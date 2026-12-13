@@ -24,6 +24,11 @@ A 3:59 music video. Her question runs through every chorus: *Is there life on Ma
 
 ## Ukraine war updates
 
+- Ivanyshyn, Volodymyr. "['Why am I doing your job?' — US Senator slams Elon Musk, Hegseth for
+   Ukraine's Starshield slowdown](https://kyivindependent.com/why-am-i-doing-your-job-us-senator-slams-elon-musk-hegseth-for-ukraines-starshield-slowdown/)."
+   *The Kyiv Independent*, December 10, 2026.
+- Fink, Jonathan. "[Musk is Brazenly 'Lying' About Starlink](https://siliconcurtain.substack.com/p/musk-is-brazenly-lying-about-starlink)."
+   *Silicon Curtain*, October 26, 2026.
 - Pirrong, Craig, and R.A.B. "[How Elon Musk and SpaceX Are Assisting Russian Strikes on Kyiv](https://klavdiia.pages.dev/docs/pirrong-rab-spacex-starshield-kyiv-2026-12-03.pdf)."
    Independent forensic brief (PDF, 6 pages), December 3, 2026.
 
