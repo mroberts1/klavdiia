@@ -44,6 +44,8 @@ A 3:59 music video. Her question runs through every chorus: *Is there life on Ma
 - Banco, Erin, and Gram Slattery. "[Exclusive: Order to limit Starshield for Ukraine came from inside White House,
    sources say](https://www.reuters.com/world/europe/order-limit-starshield-ukraine-came-inside-white-house-sources-say-2026-10-15/)."
    *Reuters*, October 15, 2026.
+- Fink, Jonathan. "[Musk says Trump did it](https://siliconcurtain.substack.com/p/musk-says-trump-did-it)."
+   *Silicon Curtain*, October 16, 2026.
 
 ## Why: the background
 
