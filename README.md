@@ -24,6 +24,11 @@ A 3:59 music video. Her question runs through every chorus: *Is there life on Ma
 
 ## Ukraine war updates
 
+- Ivanyshyn, Volodymyr. "['Why am I doing your job?' — US Senator slams Elon Musk, Hegseth for
+   Ukraine's Starshield slowdown](https://kyivindependent.com/why-am-i-doing-your-job-us-senator-slams-elon-musk-hegseth-for-ukraines-starshield-slowdown/)."
+   *The Kyiv Independent*, December 10, 2026.
+- Fink, Jonathan. "[Musk is Brazenly 'Lying' About Starlink](https://siliconcurtain.substack.com/p/musk-is-brazenly-lying-about-starlink)."
+   *Silicon Curtain*, October 26, 2026.
 - Pirrong, Craig, and R.A.B. "[How Elon Musk and SpaceX Are Assisting Russian Strikes on Kyiv](https://klavdiia.pages.dev/docs/pirrong-rab-spacex-starshield-kyiv-2026-12-03.pdf)."
    Independent forensic brief (PDF, 6 pages), December 3, 2026.
 
@@ -39,6 +44,8 @@ A 3:59 music video. Her question runs through every chorus: *Is there life on Ma
 - Banco, Erin, and Gram Slattery. "[Exclusive: Order to limit Starshield for Ukraine came from inside White House,
    sources say](https://www.reuters.com/world/europe/order-limit-starshield-ukraine-came-inside-white-house-sources-say-2026-10-15/)."
    *Reuters*, October 15, 2026.
+- Fink, Jonathan. "[Musk says Trump did it](https://siliconcurtain.substack.com/p/musk-says-trump-did-it)."
+   *Silicon Curtain*, October 16, 2026.
 
 ## Why: the background
 
