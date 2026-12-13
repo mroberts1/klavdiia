@@ -16,7 +16,8 @@ html { scroll-behavior: smooth; }
 @media (min-width: 1024px) and (hover: hover) and (pointer: fine) { html { zoom: 0.8; } }
 body {
 	margin: 0; background: var(--night); color: var(--ink);
-	font: 400 17px/1.65 'Jost', system-ui, -apple-system, 'Segoe UI', sans-serif;
+	/* 125% of the previous 17px body size; rem-based chrome (headings, nav, donate bar) stays put */
+	font: 400 21.25px/1.65 'Jost', system-ui, -apple-system, 'Segoe UI', sans-serif;
 	-webkit-font-smoothing: antialiased;
 }
 a { color: var(--yellow); text-underline-offset: 3px; }
@@ -43,7 +44,8 @@ img { max-width: 100%; display: block; }
 .prose li { margin: 0.3em 0; }
 .btn {
 	display: inline-block; padding: 0.75em 1.4em; border-radius: 999px; font-weight: 600; text-decoration: none;
-	letter-spacing: 0.04em; border: 2px solid var(--yellow); color: var(--yellow); transition: all 0.2s;
+	/* keep buttons at the pre-bump size so donate CTAs and chrome don't grow with body copy */
+	font-size: 17px; letter-spacing: 0.04em; border: 2px solid var(--yellow); color: var(--yellow); transition: all 0.2s;
 }
 .btn:hover { background: var(--yellow); color: var(--night); }
 .btn.solid { background: var(--yellow); color: var(--night); }
